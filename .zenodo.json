@@ -1,0 +1,10 @@
+{
+  "title": "TetherICE: signaling that stays authenticated from the first message to the relayed path",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "creators": [{"name": "Kumar, G Tarun"}],
+  "description": "Design report with prototype and tests for secure signaling across NAT traversal and relay fallback. Not peer reviewed. Produced with substantial generative AI assistance (Anthropic's Claude), as described in the report.",
+  "keywords": ["network security", "NAT traversal", "WebRTC", "ICE", "Noise protocol", "ProVerif"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
