@@ -4,8 +4,6 @@
 
 *Technical report, not peer reviewed. December 2026.*
 
-**AI-use statement.** This work was produced with substantial generative AI assistance (Anthropic's Claude, via Claude Code). The AI was used to select the topic, search the literature, draft the protocol design and proof sketches, write the prototype, test and verification code, run the experiments and write the text. The author is responsible for the content. It has not been peer reviewed.
-
 <p><strong>Contents</strong></p>
 
 [TOC]
@@ -466,6 +464,10 @@ At r = 2.5 Mbit/s for one hour, V = 2.25 GB. If a fraction p of N call-hours is 
 ### 6.8 Remaining evaluation plan
 
 Not yet done: (1) ICE across NATs with coturn, including carrier-grade double NAT, blocked UDP and packet loss; (2) comparison with plain WebRTC for success rate and time to first authenticated byte; (3) interruption time when a relay is killed or an interface changes mid-call; (4) parser fuzzing and a scan of the relay for forbidden ranges; (5) extending the formal model to replay state, tags and restarts, and finishing the compromise cases; (6) packet capture under `relay-only` to confirm no direct address leaks. **Success criteria:** connectivity within 1 percentage point of plain WebRTC, no accepted attack case, no address leak under `relay-only`, and added setup time close to one signaling round trip.
+
+## Acknowledgements
+
+Generative AI (Anthropic's Claude, via Claude Code) was used substantially in this work: choosing the topic, searching the literature, drafting the design and proof sketches, writing the code, running the experiments and verification, and writing the text. The author is responsible for the content.
 
 ## 7. References
 
