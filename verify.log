@@ -1,0 +1,12 @@
+== No key compromised
+1. B's address stays secret: RESULT not attacker(addrB[]) is true.  [27.1s]
+2. A's address stays secret: RESULT not attacker(addrA[]) is true.  [35.3s]
+3. Late disclosure (B releases only after A took part): RESULT inj-event(BDisclose(h_3)) ==> inj-event(AOffer(h_3)) is true.  [32.6s]
+4. A's accepted answer came from B: RESULT inj-event(AAcceptAnswer(h_3)) ==> inj-event(BAnswer(h_3)) is true.  [32.1s]
+5. PathBind agreement at B: RESULT event(BOpen(h_3,x,y)) ==> event(ABind(h_3,x,y)) is true.  [28.9s]
+6. PathBind agreement at A: RESULT event(AOpen(h_3,x,y)) ==> event(BBind(h_3,x,y)) is true.  [36.8s]
+7. reachability (must be false): RESULT not event(BDisclose(h_3)) is false.  [28.6s]
+8. reachability (must be false): RESULT not event(AAcceptAnswer(h_3)) is false.  [28.0s]
+9. reachability (must be false): RESULT not event(AOpen(h_3,x,y)) is false.  [35.3s]
+10. reachability (must be false): RESULT not event(BOpen(h_3,x,y)) is false.  [35.8s]
+== B's static key stolen from the start

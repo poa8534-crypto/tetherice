@@ -1,0 +1,5 @@
+T1 TetherICE + real ICE/DTLS/SCTP + PathBind: 50/50 calls bound; median 42 ms, p95 44 ms; offer record 1009 B, answer record 1009 B
+T2 rewritten fingerprint, stock DTLS check: connection failed (good)
+T3 modified offer record: rejected, record authentication failed
+T4 control, library check ON: man in the middle refused on both legs (good)
+T4 library check OFF: both legs connected, PathBind rejected, path bind mismatch

@@ -1,0 +1,9 @@
+full-cone | full-cone | connected 50/50 | relayed 0 | median 332 ms
+full-cone | port-restricted | connected 50/50 | relayed 0 | median 331 ms
+full-cone | symmetric | connected 50/50 | relayed 0 | median 331 ms
+port-restricted | full-cone | connected 50/50 | relayed 0 | median 402 ms
+port-restricted | port-restricted | connected 50/50 | relayed 0 | median 402 ms
+port-restricted | symmetric | connected 50/50 | relayed 50 | median 613 ms
+symmetric | full-cone | connected 50/50 | relayed 0 | median 402 ms
+symmetric | port-restricted | connected 50/50 | relayed 50 | median 613 ms
+symmetric | symmetric | connected 50/50 | relayed 50 | median 616 ms

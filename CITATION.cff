@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "TetherICE: signaling that stays authenticated from the first message to the relayed path"
+type: software
+authors:
+  - given-names: "G Tarun"
+    family-names: "Kumar"
+date-released: "2026-12-08"
+license: MIT

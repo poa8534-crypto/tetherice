@@ -1,0 +1,10 @@
+skB | Late disclosure (B releases only after A took part) | NO RESULT | 188s
+skB | PathBind agreement at B | NO RESULT | 170s
+later | B's address stays secret | RESULT not attacker_p1(addrB[]) is true. | 18s
+later | A's address stays secret | RESULT not attacker_p1(addrA[]) is true. | 18s
+skB | B's address stays secret | NO RESULT | 164s
+skA | Late disclosure (B releases only after A took part) | RESULT inj-event(BDisclose(h_2)) ==> inj-event(AOffer(h_2)) is false. RESULT (even event(BDisclose(h_2)) ==> event(AOffer(h_2)) is false.) | 13s
+skB | PathBind agreement at A | NO RESULT | 192s
+skA | A's address stays secret | RESULT not attacker(addrA[]) is true. | 10s
+skB | A's address stays secret | NO RESULT | 175s
+skA | PathBind agreement at A | RESULT event(AOpen(h_2,x,y)) ==> event(BBind(h_2,x,y)) is true. | 12s
