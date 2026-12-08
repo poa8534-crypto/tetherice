@@ -1,7 +1,7 @@
 # TetherICE
 
 **Secure signaling across NAT traversal and relay fallback**
-G Tarun Kumar · 2026
+G Tarun Kumar · [ORCID 0009-0006-6372-9386](https://orcid.org/0009-0006-6372-9386) · 2026
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24969256.svg)](https://doi.org/10.5281/zenodo.24969256)
 
